@@ -1,0 +1,29 @@
+{
+  "name": "proto-kit",
+  "version": "0.1.0",
+  "description": "Shared principles, partition skills and a project template for rapid prototyping with Claude Code.",
+  "type": "module",
+  "bin": {
+    "proto-kit": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "global",
+    "template"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3ur3k4/proto-kit.git"
+  },
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "claude-md",
+    "template"
+  ],
+  "license": "MIT"
+}
